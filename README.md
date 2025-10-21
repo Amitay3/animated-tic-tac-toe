@@ -20,3 +20,7 @@ Includes smooth **animations**, hover highlights, and different **AI difficultie
 ## 🚀 How to Play
 1. Download the repo.
 2. Inside the folder, just run the Tictactoe.exe
+
+---
+
+![ExampleGame](./example_game.gif)
